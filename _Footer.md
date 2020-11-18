@@ -9,3 +9,7 @@ Det skal i systemet være muligt at se en oversigt over bygninger og det skal v�
 Der findes overordnet set to typer af sensorer: En temperatursensor, hvorfra der kan læses en temperatur for en given bygning (eller for et givent sted i denne bygning), og en CO2 sensor der kan måler CO2 niveauet for bygningen (eller for et givent sted i denne bygning).
 
 Det skal være muligt at tilføje og fjerne sensorer og aktuatorer fra en bygning, ligesom det skal være muligt at tilføje eller fjerne bygninger fra systemet.
+
+
+(Aktuatoren fungerer med en energikilde, sædvanligvis i form af elektrisk energi, hydraulisk trykforskel eller pneumatik trykforskel - og omsætter denne energi til en eller anden slags mekanisk bevægelse.)
+(En sensor eller føler er en enhed, som reagerer på en fysisk påvirkning og som reaktion giver et signal.)
