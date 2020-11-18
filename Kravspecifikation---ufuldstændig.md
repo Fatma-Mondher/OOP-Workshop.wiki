@@ -1,0 +1,1 @@
+/Users/sevenM/Desktop/Skærmbillede 2020-11-18 kl. 12.59.45.png
