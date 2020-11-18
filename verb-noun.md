@@ -7,8 +7,8 @@ Noun:
 * Value
   
 Verb:  
-Add
-Remove
-Administreres
-Measure
-Load 
+* Add
+* Remove
+* Administreres
+* Measure
+* Load 
